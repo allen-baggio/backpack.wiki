@@ -1,1 +1,4 @@
-To be continued
+# Prerequisites
++ Python
++ Django
++ Mysql
