@@ -7,14 +7,15 @@
 + Mysql
 
 ## Steps
-### DB
+### Setup tables
 `
 python manage.py makemigrations
 python manage.py migrate
 `
 
-## Local Dev
+## Local Dev server
 Go to root folder
+
 `
 python manage.py runserver
 `
