@@ -2,8 +2,8 @@
 
 ## Prerequisites
 ### Install the following packages
-+ Python
-+ Django
++ Python 2.x
++ Django 1.8.x
 + Mysql
 
 ## Steps
