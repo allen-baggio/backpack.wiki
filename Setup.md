@@ -25,10 +25,10 @@ python manage.py runserver
 `
 
 ## Create superuser
-1 run `
+1. run `
 python manage.py createsuperuser
 `
-1 And enter the admin username and password you want to create
-3 Go to browser, enter http://localhost:8000/admin, and use the username and password you just created
-4 Then you will see a UI, that you can edit the Mysql data
+2. And enter the admin username and password you want to create
+3. Go to browser, enter http://localhost:8000/admin, and use the username and password you just created
+4. Then you will see a UI, that you can edit the Mysql data
 
