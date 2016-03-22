@@ -30,4 +30,6 @@ python manage.py createsuperuser
 `
 
 And enter the admin username and password you want to create
+Go to browser, enter http://localhost:8000/admin, and use the username and password you just created
+Then you will see a UI, that you can edit the Mysql data
 
