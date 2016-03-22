@@ -17,7 +17,7 @@ python manage.py migrate
 `
 
 
-## Local Dev server
+## Local dev server
 Go to root folder
 
 `
