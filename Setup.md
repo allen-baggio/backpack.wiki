@@ -23,3 +23,11 @@ Go to root folder
 `
 python manage.py runserver
 `
+
+## Create superuser
+run`
+python manage.py createsuperuser
+`
+
+And enter the admin username and password you want to create
+
