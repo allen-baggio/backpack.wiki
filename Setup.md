@@ -6,7 +6,7 @@
 + Django 1.8.x
 + Mysql
 
-## Steps
+## Dev Env Stepup
 ### Setup tables
 `
 python manage.py makemigrations
