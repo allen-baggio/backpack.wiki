@@ -15,6 +15,7 @@ python manage.py syncdb
 `
 
 if make changes to model, run
+
 `
 python manage.py makemigrations
 `
