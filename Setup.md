@@ -13,10 +13,12 @@ Initial check out, run
 `
 python manage.py syncdb
 `
+
 if make changes to model, run
 `
 python manage.py makemigrations
 `
+
 `
 python manage.py migrate
 `
@@ -29,6 +31,7 @@ python manage.py runserver
 
 ### 3.Create superuser
 On step 1 - setup tables, it will ask you to create superuser, if you didn't create, you can create one as following:
+
 1. run `
 python manage.py createsuperuser
 `
