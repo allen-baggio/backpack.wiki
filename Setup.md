@@ -7,31 +7,28 @@
 + Mysql
 
 ## Dev Env Stepup
-### Setup tables
 
-#### Initial check out
+### 1. Setup tables
+Initial check out, run
 `
 python manage.py syncdb
 `
-
-#### After make changes to model
+if make changes to model, run
 `
 python manage.py makemigrations
 `
-
 `
 python manage.py migrate
 `
 
-
-## Local dev server
+### 2.Local dev server
 Go to root folder
-
 `
 python manage.py runserver
 `
 
-## Create superuser
+### 3.Create superuser
+On step 1 - setup tables, it will ask you to create superuser, if you didn't create, you can create one as following:
 1. run `
 python manage.py createsuperuser
 `
