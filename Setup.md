@@ -8,6 +8,13 @@
 
 ## Dev Env Stepup
 ### Setup tables
+
+#### Initial check out
+`
+python manage.py syncdb
+`
+
+#### After make changes to model
 `
 python manage.py makemigrations
 `
