@@ -42,7 +42,7 @@ python manage.py createsuperuser
 
 ## DB settings when run on Pythonanywhere
 In settings.py, change the code on pythonanywhere server to the following:
-
+`
    DATABASES = {
        'default': {
             'ENGINE': 'django.db.backends.mysql',
@@ -53,3 +53,4 @@ In settings.py, change the code on pythonanywhere server to the following:
             'PASSWORD': 'origou2016',
         }
     }
+`
