@@ -40,3 +40,15 @@ python manage.py createsuperuser
 3. Go to browser, enter http://localhost:8000/admin, and use the username and password you just created
 4. Then you will see a UI, that you can edit the Mysql data
 
+## DB settings when run on Pythonanywhere
+In settings.py, change the code on pythonanywhere server to the following:
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'phokon$test',
+        'HOST': 'phokon.mysql.pythonanywhere-services.com',
+        'PORT': 3306,
+        'USER': 'phokon',
+        'PASSWORD': 'origou2016',
+    }
+}
