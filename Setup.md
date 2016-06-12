@@ -43,8 +43,8 @@ python manage.py createsuperuser
 ## DB settings when run on Pythonanywhere
 In settings.py, change the code on pythonanywhere server to the following:
 `
-   DATABASES = {
-       'default': {
+DATABASES = {
+   'default': {
             'ENGINE': 'django.db.backends.mysql',
             'NAME': 'phokon$test',
             'HOST': 'phokon.mysql.pythonanywhere-services.com',
