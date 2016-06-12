@@ -41,7 +41,7 @@ python manage.py createsuperuser
 4. Then you will see a UI, that you can edit the Mysql data
 
 ## DB settings when run on Pythonanywhere
-In settings.py, change the code on pythonanywhere server to the following:
+In `settings.py` on `pythonanywhere` server to the following:
 ```
 DATABASES = {
    'default': {
