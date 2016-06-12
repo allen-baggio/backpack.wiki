@@ -45,12 +45,12 @@ In settings.py, change the code on pythonanywhere server to the following:
 ```
 DATABASES = {
    'default': {
-            'ENGINE': 'django.db.backends.mysql',
-            'NAME': 'phokon$test',
-            'HOST': 'phokon.mysql.pythonanywhere-services.com',
-            'PORT': 3306,
-            'USER': 'phokon',
-            'PASSWORD': 'origou2016',
-        }
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'phokon$test',
+        'HOST': 'phokon.mysql.pythonanywhere-services.com',
+        'PORT': 3306,
+        'USER': 'phokon',
+        'PASSWORD': 'origou2016',
     }
+}
 ```
